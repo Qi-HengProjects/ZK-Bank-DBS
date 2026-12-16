@@ -4,7 +4,7 @@ import javax.swing.*;
 import java.awt.*;
 
 
-public class Main extends JFrame {
+public class  Main extends JFrame {
     // Create the one and only data manager
 
     public static DataManager dataManager = new DataManager("bank_data.json");

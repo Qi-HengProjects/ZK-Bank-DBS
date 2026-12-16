@@ -306,5 +306,36 @@
         "startingDate": "2026-04-20"
       }
     ]
+  },
+  {
+    "name": "testing",
+    "IC_No": "123456789000",
+    "birthday": "2006-11-01",
+    "gender": "Male",
+    "nationality": "Malaysia",
+    "race": "Indian",
+    "religion": "Christian",
+    "telNo": "01244556677",
+    "address": "petaling jaya",
+    "username": "test",
+    "password": "test",
+    "userID": "U005",
+    "company": "test",
+    "occupation": "test",
+    "incomeSource": "test",
+    "grossIncome": "1000",
+    "netIncome": "1000",
+    "requestLoanAmount": "Not specified",
+    "requestLoanStatus": "Not specified",
+    "requestLoanPeriod": "Not specified",
+    "requestLoanPurpose": "Not specified",
+    "accountApplication": "Not specified",
+    "applicationStatus": "PENDING",
+    "applicationType": "Current",
+    "initialDeposit": "500",
+    "savingsAccounts": [],
+    "currentAccounts": [],
+    "transactions": [],
+    "loans": []
   }
 ]
